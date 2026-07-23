@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:name=".TransportApplication"
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TransportManager">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".dashboard.DashboardActivity" />
+        <activity android:name=".member.MemberActivity" />
+        <activity android:name=".member.AddMemberActivity" />
+        <activity android:name=".member.EditMemberActivity" />
+        <activity android:name=".member.MemberDetailsActivity" />
+        <activity android:name=".trip.TripEntryActivity" />
+        <activity android:name=".trip.TripHistoryActivity" />
+        <activity android:name=".reports.ReportsActivity" />
+        <activity android:name=".reports.MonthlyReportActivity" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,1 @@
+Android Studio starter project for Transport Manager app.
